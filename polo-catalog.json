@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 2,
+  "minimumClientVersion": "0.3.0",
+  "shop_enabled": true,
+  "inventory_enabled": true,
+  "team_management_enabled": true,
+  "teams": [
+    {
+      "teamId": "example_remote_team",
+      "teamName": "Example Remote Team",
+      "primaryColorHex": "9E3B37",
+      "secondaryColorHex": "E6B96A",
+      "badgeUrl": "",
+      "assetVersion": 1,
+      "isUnlockedByDefault": false,
+      "unlockCostCoins": 5000,
+      "starterRiderIds": [
+        "example_remote_rider_1",
+        "example_remote_rider_2",
+        "example_remote_rider_3",
+        "example_remote_rider_4",
+        "example_remote_rider_5",
+        "example_remote_rider_6"
+      ],
+      "extraRiderIds": [],
+      "available": true
+    }
+  ],
+  "riders": [
+    {
+      "description": "A polo rider for Chitral. Build this rider's strike force, accuracy and control through training and equipment.",
+      "riderId": "example_chitral_free_reserve",
+      "displayName": "Example Free Reserve",
+      "teamId": "team_chitral_a",
+      "defaultHorseId": "example_reserve_horse_1",
+      "visualId": "mounted_default",
+      "portraitUrl": "",
+      "baseStrikeForce": 75,
+      "baseAccuracy": 65,
+      "baseControl": 65,
+      "assetVersion": 1,
+      "isUnlockedByDefault": true,
+      "unlockCostCoins": 0,
+      "defaultEquipment": [
+        {
+          "slot": 1,
+          "itemId": "jersey_team"
+        }
+      ],
+      "available": true
+    },
+    {
+      "description": "A polo rider for Chitral. Build this rider's strike force, accuracy and control through training and equipment.",
+      "riderId": "example_chitral_hire_reserve",
+      "displayName": "Example Hire Reserve",
+      "teamId": "team_chitral_a",
+      "defaultHorseId": "example_reserve_horse_2",
+      "visualId": "mounted_default",
+      "portraitUrl": "",
+      "baseStrikeForce": 75,
+      "baseAccuracy": 65,
+      "baseControl": 65,
+      "assetVersion": 1,
+      "isUnlockedByDefault": false,
+      "unlockCostCoins": 1800,
+      "defaultEquipment": [
+        {
+          "slot": 1,
+          "itemId": "jersey_team"
+        }
+      ],
+      "available": true
+    },
+    {
+      "description": "A polo rider for Chitral. Build this rider's strike force, accuracy and control through training and equipment.",
+      "riderId": "example_remote_rider_1",
+      "displayName": "Example Rider 1",
+      "teamId": "example_remote_team",
+      "defaultHorseId": "horse_chitral_1",
+      "visualId": "mounted_default",
+      "portraitUrl": "",
+      "baseStrikeForce": 75,
+      "baseAccuracy": 65,
+      "baseControl": 65,
+      "assetVersion": 1,
+      "isUnlockedByDefault": true,
+      "unlockCostCoins": 0,
+      "defaultEquipment": [
+        {
+          "slot": 1,
+          "itemId": "jersey_team"
+        }
+      ],
+      "available": true
+    },
+    {
+      "description": "A polo rider for Chitral. Build this rider's strike force, accuracy and control through training and equipment.",
+      "riderId": "example_remote_rider_2",
+      "displayName": "Example Rider 2",
+      "teamId": "example_remote_team",
+      "defaultHorseId": "horse_chitral_2",
+      "visualId": "mounted_default",
+      "portraitUrl": "",
+      "baseStrikeForce": 77,
+      "baseAccuracy": 66,
+      "baseControl": 66,
+      "assetVersion": 1,
+      "isUnlockedByDefault": true,
+      "unlockCostCoins": 0,
+      "defaultEquipment": [
+        {
+          "slot": 1,
+          "itemId": "jersey_team"
+        }
+      ],
+      "available": true
+    },
+    {
+      "description": "A polo rider for Chitral. Build this rider's strike force, accuracy and control through training and equipment.",
+      "riderId": "example_remote_rider_3",
+      "displayName": "Example Rider 3",
+      "teamId": "example_remote_team",
+      "defaultHorseId": "horse_chitral_3",
+      "visualId": "mounted_default",
+      "portraitUrl": "",
+      "baseStrikeForce": 79,
+      "baseAccuracy": 67,
+      "baseControl": 67,
+      "assetVersion": 1,
+      "isUnlockedByDefault": true,
+      "unlockCostCoins": 0,
+      "defaultEquipment": [
+        {
+          "slot": 1,
+          "itemId": "jersey_team"
+        }
+      ],
+      "available": true
+    },
+    {
+      "description": "A polo rider for Chitral. Build this rider's strike force, accuracy and control through training and equipment.",
+      "riderId": "example_remote_rider_4",
+      "displayName": "Example Rider 4",
+      "teamId": "example_remote_team",
+      "defaultHorseId": "horse_chitral_4",
+      "visualId": "mounted_default",
+      "portraitUrl": "",
+      "baseStrikeForce": 81,
+      "baseAccuracy": 68,
+      "baseControl": 68,
+      "assetVersion": 1,
+      "isUnlockedByDefault": true,
+      "unlockCostCoins": 0,
+      "defaultEquipment": [
+        {
+          "slot": 1,
+          "itemId": "jersey_team"
+        }
+      ],
+      "available": true
+    },
+    {
+      "description": "A polo rider for Chitral. Build this rider's strike force, accuracy and control through training and equipment.",
+      "riderId": "example_remote_rider_5",
+      "displayName": "Example Rider 5",
+      "teamId": "example_remote_team",
+      "defaultHorseId": "horse_chitral_5",
+      "visualId": "mounted_default",
+      "portraitUrl": "",
+      "baseStrikeForce": 83,
+      "baseAccuracy": 69,
+      "baseControl": 69,
+      "assetVersion": 1,
+      "isUnlockedByDefault": true,
+      "unlockCostCoins": 0,
+      "defaultEquipment": [
+        {
+          "slot": 1,
+          "itemId": "jersey_team"
+        }
+      ],
+      "available": true
+    },
+    {
+      "description": "A polo rider for Chitral. Build this rider's strike force, accuracy and control through training and equipment.",
+      "riderId": "example_remote_rider_6",
+      "displayName": "Example Rider 6",
+      "teamId": "example_remote_team",
+      "defaultHorseId": "horse_chitral_6",
+      "visualId": "mounted_default",
+      "portraitUrl": "",
+      "baseStrikeForce": 85,
+      "baseAccuracy": 70,
+      "baseControl": 70,
+      "assetVersion": 1,
+      "isUnlockedByDefault": true,
+      "unlockCostCoins": 0,
+      "defaultEquipment": [
+        {
+          "slot": 1,
+          "itemId": "jersey_team"
+        }
+      ],
+      "available": true
+    }
+  ],
+  "horses": [
+    {
+      "description": "Hindukush 1 is a bay polo horse. Its speed, energy capacity and recovery can be developed with individual training and horse tack.",
+      "thumbnailUrl": "",
+      "horseId": "example_reserve_horse_1",
+      "horseName": "Example Reserve Horse 1",
+      "baseRigId": "mounted_default",
+      "coatMaterialId": "bay",
+      "coatTextureUrl": "",
+      "modelUrl": "",
+      "weightKg": 450,
+      "baseSpeed": 10,
+      "baseStamina": 100,
+      "baseStaminaRecharge": 8,
+      "isPurchasableInShop": false,
+      "available": true,
+      "unlockCostCoins": 0,
+      "assetVersion": 1,
+      "defaultEquipment": []
+    },
+    {
+      "description": "Hindukush 1 is a bay polo horse. Its speed, energy capacity and recovery can be developed with individual training and horse tack.",
+      "thumbnailUrl": "",
+      "horseId": "example_reserve_horse_2",
+      "horseName": "Example Reserve Horse 2",
+      "baseRigId": "mounted_default",
+      "coatMaterialId": "bay",
+      "coatTextureUrl": "",
+      "modelUrl": "",
+      "weightKg": 450,
+      "baseSpeed": 10,
+      "baseStamina": 100,
+      "baseStaminaRecharge": 8,
+      "isPurchasableInShop": false,
+      "available": true,
+      "unlockCostCoins": 0,
+      "assetVersion": 1,
+      "defaultEquipment": []
+    }
+  ],
+  "riderEquipment": [],
+  "horseEquipment": [],
+  "assets": [],
+  "festivalGifts": []
+}
