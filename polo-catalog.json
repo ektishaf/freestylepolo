@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 2,
+  "catalogVersion": 3,
   "minimumClientVersion": "0.3.0",
   "shop_enabled": true,
   "inventory_enabled": true,
@@ -245,7 +245,25 @@
       "defaultEquipment": []
     }
   ],
-  "riderEquipment": [],
+  "riderEquipment": [
+    {
+      "itemId": "jersey_festival_2026",
+      "displayName": "Festival Jersey",
+      "description": "A special festival jersey for your polo rider.",
+      "slot": 1,
+      "isPurchasableInShop": true,
+      "available": true,
+      "priceCoins": 500,
+      "assetVersion": 1,
+      "visualId": "jersey_emerald",
+      "iconUrl": "",
+      "textureUrl": "",
+      "modelUrl": "",
+      "bonusStrikeForce": 0,
+      "bonusAccuracy": 0,
+      "bonusControl": 0
+}
+  ],
   "horseEquipment": [],
   "assets": [],
   "festivalGifts": []
