@@ -14,8 +14,8 @@
   },
 
   "content": {
-    "catalogUrl": "https://ektishaf.com/freestylepolo/polo-catalog.json",
-    "assetBaseUrl": "https://ektishaf.com/freestylepolo/",
+    "catalogUrl": "https://assets.ektishaf.com/freestylepolo/polo-catalog.json",
+    "assetBaseUrl": "https://assets.ektishaf.com/freestylepolo/",
     "catalogCacheHours": 6
   },
 
