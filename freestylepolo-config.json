@@ -22,5 +22,14 @@
   "links": {
     "privacyPolicyUrl": "https://ektishaf.com/freestylepolo/privacypolicy.html",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.descendedideas.freestylepolo"
-  }
+  },
+  
+  "coinGifts": [
+    {
+      "giftId": "release_coin_gift_2026",
+      "title": "A gift from Freestyle Polo",
+      "coins": 2000,
+      "enabled": true
+    }
+  ]
 }
