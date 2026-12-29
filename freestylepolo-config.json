@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "configVersion": 2,
+  "configVersion": 3,
 
   "refresh": {
     "cacheHours": 4
