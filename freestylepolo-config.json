@@ -1,29 +1,24 @@
 {
   "schemaVersion": 1,
   "configVersion": 3,
-
   "refresh": {
     "cacheHours": 4
   },
-
   "ads": {
     "enabled": true,
     "bannerEnabled": true,
     "interstitialEnabled": true,
     "rewardedEnabled": true
   },
-
   "content": {
     "catalogUrl": "https://assets.ektishaf.com/freestylepolo/polo-catalog.json",
     "assetBaseUrl": "https://assets.ektishaf.com/freestylepolo/",
     "catalogCacheHours": 6
   },
-
   "links": {
     "privacyPolicyUrl": "https://ektishaf.com/freestylepolo/privacypolicy.html",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.descendedideas.freestylepolo"
   },
-  
   "coinGifts": [
     {
       "giftId": "release_coin_gift_2026",
