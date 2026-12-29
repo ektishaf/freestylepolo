@@ -30,6 +30,12 @@
       "title": "A gift from Freestyle Polo",
       "coins": 2000,
       "enabled": true
+    },
+    {
+      "giftId": "coin_gift_1000_001",
+      "title": "1,000 coins for you!",
+      "coins": 1000,
+      "enabled": true
     }
   ]
 }
